@@ -2,7 +2,7 @@ package reserva.steps;
 
 import io.cucumber.java.pt.Dado;
 import io.cucumber.java.pt.Quando;
-import main.java.reserva.ReservaService;
+import reserva.ReservaService;
 import io.cucumber.java.pt.Então;
 import static org.junit.jupiter.api.Assertions.*;
 

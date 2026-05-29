@@ -1,4 +1,4 @@
-package main.java.reserva;
+package reserva;
 
 import java.util.Set;
 

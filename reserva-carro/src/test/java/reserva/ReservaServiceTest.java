@@ -1,9 +1,7 @@
-package test.java.runner;
+package reserva;
 
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
-
-import main.java.reserva.ReservaService;
 
 public class ReservaServiceTest {
     private ReservaService item = new ReservaService();
